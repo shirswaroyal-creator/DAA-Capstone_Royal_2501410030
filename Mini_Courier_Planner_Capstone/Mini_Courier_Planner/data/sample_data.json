@@ -1,0 +1,116 @@
+{
+  "depot": "Depot",
+  "vehicle_capacity": 15,
+  "parcels": [
+    {
+      "id": "P01",
+      "name": "Documents",
+      "deadline": 2,
+      "priority": 5,
+      "weight": 2,
+      "value": 80
+    },
+    {
+      "id": "P02",
+      "name": "Electronics",
+      "deadline": 1,
+      "priority": 4,
+      "weight": 7,
+      "value": 150
+    },
+    {
+      "id": "P03",
+      "name": "Books",
+      "deadline": 3,
+      "priority": 3,
+      "weight": 5,
+      "value": 90
+    },
+    {
+      "id": "P04",
+      "name": "Medicine Box",
+      "deadline": 1,
+      "priority": 5,
+      "weight": 4,
+      "value": 120
+    },
+    {
+      "id": "P05",
+      "name": "Clothing",
+      "deadline": 4,
+      "priority": 2,
+      "weight": 6,
+      "value": 70
+    },
+    {
+      "id": "P06",
+      "name": "Small Parcel",
+      "deadline": 2,
+      "priority": 4,
+      "weight": 3,
+      "value": 65
+    }
+  ],
+  "edges": [
+    [
+      "Depot",
+      "A",
+      4
+    ],
+    [
+      "Depot",
+      "B",
+      7
+    ],
+    [
+      "Depot",
+      "C",
+      3
+    ],
+    [
+      "A",
+      "B",
+      2
+    ],
+    [
+      "A",
+      "C",
+      5
+    ],
+    [
+      "A",
+      "D",
+      6
+    ],
+    [
+      "B",
+      "C",
+      4
+    ],
+    [
+      "B",
+      "D",
+      3
+    ],
+    [
+      "B",
+      "E",
+      5
+    ],
+    [
+      "C",
+      "D",
+      4
+    ],
+    [
+      "C",
+      "E",
+      6
+    ],
+    [
+      "D",
+      "E",
+      2
+    ]
+  ]
+}

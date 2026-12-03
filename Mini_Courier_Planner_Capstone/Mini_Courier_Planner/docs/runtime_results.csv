@@ -1,0 +1,5 @@
+Component,Runtime_seconds,Note
+sorting_seconds,0.0000146620,Sample measurement; varies by machine
+knapsack_seconds,0.0000271400,Sample measurement; varies by machine
+dijkstra_seconds,0.0000161540,Sample measurement; varies by machine
+nearest_neighbor_tour_seconds,0.0000629030,Sample measurement; varies by machine

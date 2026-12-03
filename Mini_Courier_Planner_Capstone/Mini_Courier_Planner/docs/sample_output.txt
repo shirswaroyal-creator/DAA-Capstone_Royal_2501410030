@@ -1,0 +1,48 @@
+MINI-COURIER PLANNER
+=======================================================
+
+1. PARCEL PRIORITIZATION
+P04: Medicine Box | deadline=1 | priority=5
+P02: Electronics | deadline=1 | priority=4
+P01: Documents | deadline=2 | priority=5
+P06: Small Parcel | deadline=2 | priority=4
+P03: Books | deadline=3 | priority=3
+P05: Clothing | deadline=4 | priority=2
+
+2. OPTIMAL PACKING PLAN (0/1 KNAPSACK)
+Capacity: 15 kg
+Used: 14 kg | Total value: 355
+- P04: Medicine Box (4 kg, value 120)
+- P01: Documents (2 kg, value 80)
+- P06: Small Parcel (3 kg, value 65)
+- P03: Books (5 kg, value 90)
+
+3. DELIVERY ROUTE (NEAREST-NEIGHBOR APPROXIMATION)
+Depot -> C -> B -> A -> D -> E -> Depot
+Total route distance: 25 km
+  Depot to C: Depot -> C (3 km)
+  C to B: C -> B (4 km)
+  B to A: B -> A (2 km)
+  A to D: A -> B -> D (5 km)
+  D to E: D -> E (2 km)
+  E to Depot: E -> C -> Depot (9 km)
+
+4. RUNTIME MEASUREMENTS
+sorting_seconds: 0.00000207 seconds
+knapsack_seconds: 0.00001503 seconds
+dijkstra_seconds: 0.00000619 seconds
+nearest_neighbor_tour_seconds: 0.00004077 seconds
+
+Note: Runtime depends on computer, Python version and input size.
+
+ERROR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
